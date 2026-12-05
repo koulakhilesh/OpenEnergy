@@ -1,33 +1,33 @@
 {
- "day": "2026-12-05",
- "issued": "2026-12-04T18:08:00Z",
- "pricesKnownUntil": "2026-12-03T00:00:00Z",
- "start": "2026-12-05T00:00:00Z",
+ "day": "2026-12-06",
+ "issued": "2026-12-05T18:18:00Z",
+ "pricesKnownUntil": "2026-12-04T00:00:00Z",
+ "start": "2026-12-06T00:00:00Z",
  "forecast": [
-  171.76,
-  166.87,
-  165.65,
-  165.64,
-  161.02,
-  159.2,
-  155.45,
-  160.98,
-  169.41,
-  173.33,
-  175.05,
-  180.06,
-  186.71,
-  189.2,
-  190.49,
-  194.71,
-  202.85,
-  210.95,
-  207.78,
-  200.18,
-  201.25,
-  199.4,
-  197.84,
-  194.5
+  307.9,
+  307.96,
+  306.96,
+  298.28,
+  290.57,
+  287.65,
+  286.71,
+  287.16,
+  288.56,
+  291.6,
+  306.18,
+  309.89,
+  310.46,
+  311.93,
+  310.68,
+  304.29,
+  301.03,
+  323.57,
+  321.23,
+  293.35,
+  285.49,
+  283.65,
+  280.13,
+  280.49
  ],
  "planMw": [
   0.0,
@@ -35,8 +35,8 @@
   0.0,
   0.0,
   0.0,
-  -0.053,
-  -1.0,
+  0.0,
+  0.0,
   0.0,
   0.0,
   0.0,
@@ -52,18 +52,11 @@
   0.0,
   0.0,
   0.0,
-  0.0,
-  0.0
+  -1.0,
+  -0.053
  ],
  "stretch": 1.0,
  "track": [
-  {
-   "day": "2026-11-19",
-   "mae": 14.41,
-   "earned": 28.5,
-   "perfect": 67.14,
-   "catchUp": false
-  },
   {
    "day": "2026-11-20",
    "mae": 9.5,
@@ -154,6 +147,13 @@
    "earned": 75.21,
    "perfect": 115.98,
    "catchUp": true
+  },
+  {
+   "day": "2026-12-03",
+   "mae": 154.41,
+   "earned": 604.26,
+   "perfect": 679.41,
+   "catchUp": true
   }
  ],
  "summary": {
@@ -168,10 +168,10 @@
   "from": "2026-11-04"
  },
  "waiting": [
-  "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-05"
  ],
- "pricesPublishedUntil": "2026-12-03T00:00:00Z",
+ "pricesPublishedUntil": "2026-12-04T00:00:00Z",
  "note": "OpenEnergy's fundamentals forecast, trained on every price published so far and run on the system operator's latest demand and wind forecasts for tomorrow, once a day (GitHub can start the run hours late). Ember publishes day-ahead prices two to five days late, so a live forecast knows fewer recent prices than the backtest assumes: its price level comes from the latest 24 published hours. Each forecast is scored once the day's prices are published: mean absolute error, and what a 1 MW, 2 MWh battery (GBP 5/MWh wear) earns at the real prices planning on it, against planning with perfect foresight. A day missed by a failed run is caught up later with only what was known at noon the day before and prices to three days before; it is shown but not counted in the summaries.",
  "attribution": [
   "GB day-ahead prices: Ember, European Wholesale Electricity Price Data (hourly, United Kingdom), https://ember-energy.org/data/european-wholesale-electricity-price-data/, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); Ember's primary sources are ENTSO-E and EMR Settlement. Converted from EUR to GBP with European Central Bank euro reference rates (source: ECB), using the latest rate on or before each day. OpenEnergy is not affiliated with or endorsed by Ember or the ECB.",
