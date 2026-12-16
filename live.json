@@ -1,118 +1,62 @@
 {
- "day": "2026-12-09",
- "issued": "2026-12-08T21:28:00Z",
- "pricesKnownUntil": "2026-12-07T00:00:00Z",
- "start": "2026-12-09T00:00:00Z",
+ "day": "2026-12-17",
+ "issued": "2026-12-16T19:32:00Z",
+ "pricesKnownUntil": "2026-12-15T00:00:00Z",
+ "start": "2026-12-17T00:00:00Z",
  "forecast": [
-  138.39,
-  137.94,
-  134.82,
-  130.87,
-  131.73,
-  147.68,
-  151.29,
-  168.47,
-  178.52,
-  166.76,
-  177.45,
-  182.44,
-  185.83,
-  188.0,
-  193.63,
-  200.68,
-  207.6,
-  214.57,
-  228.04,
-  224.88,
-  214.3,
-  209.41,
-  203.93,
-  192.9
+  137.03,
+  138.02,
+  134.06,
+  129.74,
+  125.42,
+  125.38,
+  129.73,
+  147.92,
+  164.68,
+  158.95,
+  150.82,
+  138.66,
+  129.51,
+  124.45,
+  123.84,
+  128.41,
+  128.52,
+  133.3,
+  131.65,
+  121.94,
+  114.68,
+  95.03,
+  78.96,
+  70.24
  ],
  "planMw": [
   0.0,
   0.0,
   0.0,
-  -1.0,
+  0.0,
   -0.053,
-  0.0,
-  0.0,
-  0.0,
-  0.0,
-  0.0,
-  0.0,
-  0.0,
-  0.0,
-  0.0,
-  0.0,
-  0.0,
+  -1.0,
   0.0,
   0.0,
   1.0,
-  0.853,
+  0.9,
   0.0,
   0.0,
   0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  -0.053,
   -1.0
  ],
  "stretch": 1.0,
  "track": [
-  {
-   "day": "2026-11-23",
-   "mae": 19.05,
-   "earned": 79.58,
-   "perfect": 183.76,
-   "catchUp": false
-  },
-  {
-   "day": "2026-11-24",
-   "mae": 18.6,
-   "earned": 38.17,
-   "perfect": 43.81,
-   "catchUp": false
-  },
-  {
-   "day": "2026-11-25",
-   "mae": 18.79,
-   "earned": 63.48,
-   "perfect": 80.87,
-   "catchUp": false
-  },
-  {
-   "day": "2026-11-26",
-   "mae": 33.78,
-   "earned": 35.06,
-   "perfect": 90.5,
-   "catchUp": false
-  },
-  {
-   "day": "2026-11-27",
-   "mae": 41.9,
-   "earned": 184.93,
-   "perfect": 186.41,
-   "catchUp": false
-  },
-  {
-   "day": "2026-11-28",
-   "mae": 13.96,
-   "earned": 3.26,
-   "perfect": 29.69,
-   "catchUp": false
-  },
-  {
-   "day": "2026-11-29",
-   "mae": 10.12,
-   "earned": 36.16,
-   "perfect": 37.86,
-   "catchUp": false
-  },
-  {
-   "day": "2026-11-30",
-   "mae": 13.37,
-   "earned": 45.77,
-   "perfect": 51.31,
-   "catchUp": false
-  },
   {
    "day": "2026-12-01",
    "mae": 9.82,
@@ -154,24 +98,80 @@
    "earned": 59.59,
    "perfect": 123.85,
    "catchUp": false
+  },
+  {
+   "day": "2026-12-07",
+   "mae": 63.22,
+   "earned": 275.95,
+   "perfect": 322.08,
+   "catchUp": false
+  },
+  {
+   "day": "2026-12-08",
+   "mae": 84.59,
+   "earned": 51.19,
+   "perfect": 140.25,
+   "catchUp": false
+  },
+  {
+   "day": "2026-12-09",
+   "mae": 18.26,
+   "earned": 37.23,
+   "perfect": 48.05,
+   "catchUp": false
+  },
+  {
+   "day": "2026-12-10",
+   "mae": 21.93,
+   "earned": -25.79,
+   "perfect": 29.72,
+   "catchUp": true
+  },
+  {
+   "day": "2026-12-11",
+   "mae": 41.13,
+   "earned": 12.05,
+   "perfect": 40.53,
+   "catchUp": true
+  },
+  {
+   "day": "2026-12-12",
+   "mae": 16.16,
+   "earned": 22.03,
+   "perfect": 27.31,
+   "catchUp": true
+  },
+  {
+   "day": "2026-12-13",
+   "mae": 19.54,
+   "earned": 44.74,
+   "perfect": 68.1,
+   "catchUp": true
+  },
+  {
+   "day": "2026-12-14",
+   "mae": 26.89,
+   "earned": 52.68,
+   "perfect": 54.56,
+   "catchUp": true
   }
  ],
  "summary": {
-  "days": 29,
-  "mae": 25.37,
-  "capture": 0.709
+  "days": 30,
+  "mae": 28.99,
+  "capture": 0.714
  },
  "sinceStart": {
-  "days": 29,
-  "mae": 25.37,
-  "capture": 0.709,
+  "days": 32,
+  "mae": 28.19,
+  "capture": 0.71,
   "from": "2026-11-04"
  },
  "waiting": [
-  "2026-12-07",
-  "2026-12-08"
+  "2026-12-15",
+  "2026-12-16"
  ],
- "pricesPublishedUntil": "2026-12-07T00:00:00Z",
+ "pricesPublishedUntil": "2026-12-15T00:00:00Z",
  "note": "OpenEnergy's fundamentals forecast, trained on every price published so far and run on the system operator's latest demand and wind forecasts for tomorrow, once a day (GitHub can start the run hours late). Ember publishes day-ahead prices two to five days late, so a live forecast knows fewer recent prices than the backtest assumes: its price level comes from the latest 24 published hours. Each forecast is scored once the day's prices are published: mean absolute error, and what a 1 MW, 2 MWh battery (GBP 5/MWh wear) earns at the real prices planning on it, against planning with perfect foresight. A day missed by a failed run is caught up later with only what was known at noon the day before and prices to three days before; it is shown but not counted in the summaries.",
  "attribution": [
   "GB day-ahead prices: Ember, European Wholesale Electricity Price Data (hourly, United Kingdom), https://ember-energy.org/data/european-wholesale-electricity-price-data/, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); Ember's primary sources are ENTSO-E and EMR Settlement. Converted from EUR to GBP with European Central Bank euro reference rates (source: ECB), using the latest rate on or before each day. OpenEnergy is not affiliated with or endorsed by Ember or the ECB.",
